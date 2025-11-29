@@ -1,0 +1,19 @@
+name: debouncer_throttler
+description: "A simple package that provides debouncing and throttling functionalities."
+version: 0.1.0
+homepage: https://github.com/Kanyade/debouncer-throttler
+repository: https://github.com/Kanyade/debouncer-throttler
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
