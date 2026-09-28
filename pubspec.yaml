@@ -1,6 +1,6 @@
 name: debouncer_throttler
 description: "A simple package that provides debouncing and throttling functionalities."
-version: 0.1.0
+version: 0.1.0+1
 homepage: https://github.com/Kanyade/debouncer-throttler
 repository: https://github.com/Kanyade/debouncer-throttler
 
